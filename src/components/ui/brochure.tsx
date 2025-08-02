@@ -1,0 +1,25 @@
+import Link from "next/link";
+import React from "react";
+import { Button } from "./button";
+import { cn } from "@/lib/utils";
+import { orbitronFont } from "@/lib/fonts";
+
+export default function Brochure() {
+  return (
+    <div className="flex items-center justify-center my-8">
+      <Button
+        asChild
+        className={cn(
+          "px-12 py-5 text-lg font-semibold rounded-[1rem]",
+          "bg-[#001f4d] text-white hover:bg-[#000d26]",
+          "shadow-[0_0_15px_4px_rgba(255,255,255,0.25)] hover:shadow-[0_0_25px_6px_rgba(255,255,255,0.4)]",
+          orbitronFont.className
+        )}
+      >
+        <Link href="/coming.png" target="_blank" rel="noopener noreferrer">
+          Download Event Brochure
+        </Link>
+      </Button>
+    </div>
+  );
+}
